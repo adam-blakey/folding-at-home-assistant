@@ -1,0 +1,17 @@
+{
+  "domain": "folding_at_home_assistant",
+  "name": "Folding at Home Assistant",
+  "codeowners": [
+    "@adam-blakey"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://faha.readthedocs.io/en/latest/",
+  "homekit": {},
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/adam-blakey/folding-at-home-assistant/issues",
+  "requirements": [],
+  "ssdp": [],
+  "version": "0.1.0",
+  "zeroconf": []
+}
